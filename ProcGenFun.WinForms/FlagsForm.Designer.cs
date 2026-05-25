@@ -28,29 +28,42 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.createFlagsButton = new Button();
-            this.SuspendLayout();
+            createFlagsButton = new System.Windows.Forms.Button();
+            saveFlagButton = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // createFlagsButton
             // 
-            this.createFlagsButton.Location = new Point(12, 12);
-            this.createFlagsButton.Name = "createFlagsButton";
-            this.createFlagsButton.Size = new Size(124, 54);
-            this.createFlagsButton.TabIndex = 0;
-            this.createFlagsButton.Text = "Create Flags";
-            this.createFlagsButton.UseVisualStyleBackColor = true;
-            this.createFlagsButton.Click += this.CreateFlagsButton_Click;
+            createFlagsButton.Location = new System.Drawing.Point(12, 12);
+            createFlagsButton.Name = "createFlagsButton";
+            createFlagsButton.Size = new System.Drawing.Size(124, 54);
+            createFlagsButton.TabIndex = 0;
+            createFlagsButton.Text = "Create Flags";
+            createFlagsButton.UseVisualStyleBackColor = true;
+            createFlagsButton.Click += CreateFlagsButton_Click;
+            // 
+            // saveFlagButton
+            // 
+            saveFlagButton.Location = new System.Drawing.Point(142, 12);
+            saveFlagButton.Name = "saveFlagButton";
+            saveFlagButton.Size = new System.Drawing.Size(124, 54);
+            saveFlagButton.TabIndex = 1;
+            saveFlagButton.Text = "Save Flag";
+            saveFlagButton.UseVisualStyleBackColor = true;
+            saveFlagButton.Click += SaveFlagButton_Click;
             // 
             // FlagsForm
             // 
-            this.AutoScaleDimensions = new SizeF(7F, 15F);
-            this.AutoScaleMode = AutoScaleMode.Font;
-            this.ClientSize = new Size(800, 645);
-            this.Controls.Add(this.createFlagsButton);
-            this.Name = "FlagsForm";
-            this.Text = "Flags";
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(800, 645);
+            Controls.Add(saveFlagButton);
+            Controls.Add(createFlagsButton);
+            Text = "Flags";
+            ResumeLayout(false);
         }
+
+        private System.Windows.Forms.Button saveFlagButton;
 
         #endregion
 

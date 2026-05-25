@@ -4,8 +4,10 @@ using ProcGenFun.Distributions;
 using ProcGenFun.Flags;
 using ProcGenFun.Flags.Generation;
 using ProcGenFun.Flags.Images;
+using ProcGenFun.Flags.Model;
 using RandN;
 using RandN.Extensions;
+using Svg;
 
 public partial class FlagsForm : Form
 {
@@ -64,5 +66,15 @@ public partial class FlagsForm : Form
 
             index++;
         }
+    }
+
+    private void SaveFlagButton_Click(object sender, EventArgs e)
+    {
+        var flag = new Flag(
+            new FlagPattern.Solid(FlagColour.Red), []);
+        
+        var flagImage = FlagImage.CreateSvg(flag);
+        
+        File.WriteAllText(path: @"C:\a\flags\flag.svg", flagImage.GetXML());
     }
 }
