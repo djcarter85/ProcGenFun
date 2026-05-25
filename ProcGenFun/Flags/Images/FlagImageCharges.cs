@@ -110,7 +110,7 @@ public static class FlagImageCharges
             ]
         };
 
-        return crescent.hasStar
+        return crescent.HasStar
             ? new SvgGroup { Children = { crescentElement, CreateSvgStar(new PointF(0.5f * radius, 0), 0.5f * radius, colour, rotationDegrees: 18) } }
             : new SvgGroup { Children = { crescentElement } };
     }
