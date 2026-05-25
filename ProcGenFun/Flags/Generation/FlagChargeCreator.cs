@@ -58,18 +58,6 @@ public static class FlagChargeCreator
                 location)
         };
 
-    public static IDistribution<IReadOnlyList<FlagCharge>> ShieldChargeDist(
-        IEnumerable<FlagColour> backgroundColours,
-        FlagChargeSize size,
-        FlagChargeLocation location) =>
-        from colour in FlagColours.AllowedAdjacentToDist(backgroundColours)
-        select (IReadOnlyList<FlagCharge>)new List<FlagCharge>
-        {
-            new(new FlagChargeShape.Shield(colour),
-                size,
-                location)
-        };
-
     public static IDistribution<IReadOnlyList<FlagCharge>> CrescentChargeDist(
         IEnumerable<FlagColour> backgroundColours,
         FlagChargeSize size,

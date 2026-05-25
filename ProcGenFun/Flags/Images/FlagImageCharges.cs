@@ -22,7 +22,6 @@ public static class FlagImageCharges
             Circle circle => GetCircleElement(circle, radius: GetRadius(charge.Size)),
             Crescent crescent => GetCrescentElement(crescent, radius: GetRadius(charge.Size)),
             Plus plus => GetPlusElement(plus, radius: GetRadius(charge.Size)),
-            Shield shield => GetShieldElement(shield, radius: GetRadius(charge.Size)),
             _ => throw new ArgumentOutOfRangeException(),
         };
 
@@ -128,25 +127,6 @@ public static class FlagImageCharges
                 new SvgLineSegment(false, new PointF(radius, 0)),
             ]
         };
-
-    private static SvgElement GetShieldElement(Shield shield, float radius)
-    {
-        var xRadius = 0.6f * radius;
-        var yRadius = 0.8f * radius;
-        
-        return new SvgPath
-        {
-            Fill = new SvgColourServer(FlagImageColours.GetColor(shield.Colour)),
-            PathData =
-            [
-                new SvgMoveToSegment(false, new PointF(-xRadius, -yRadius)),
-                new SvgLineSegment(false, new PointF(xRadius, -yRadius)),
-                new SvgLineSegment(false, new PointF(xRadius, 0)),
-                new SvgArcSegment(xRadius, yRadius, 0, SvgArcSize.Small, SvgArcSweep.Positive, false, new PointF(-xRadius, 0)),
-                new SvgClosePathSegment(false),
-            ]
-        };
-    }
 
     private static SvgPath CreateSvgStar(PointF centre, float radius, Color fillColour, float rotationDegrees = 0f) =>
         new()
