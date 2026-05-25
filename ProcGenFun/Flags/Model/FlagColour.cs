@@ -9,7 +9,7 @@ public enum FlagColour
     LightBlue,
     DarkGreen,
     LightGreen,
-    Gold,
+    Yellow,
     Black,
     Maroon,
     Orange,

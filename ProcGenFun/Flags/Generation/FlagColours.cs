@@ -52,7 +52,7 @@ public static class FlagColours
             FlagColour.DarkBlue => 90,
             FlagColour.RoyalBlue => 75,
             FlagColour.DarkGreen => 70,
-            FlagColour.Gold => 70,
+            FlagColour.Yellow => 70,
             FlagColour.Black => 65,
             FlagColour.LightGreen => 55,
             FlagColour.LightBlue => 40,

@@ -13,7 +13,7 @@ public static class FlagImageColours
             FlagColour.DarkBlue => Color.FromArgb(0, 51, 160),
             FlagColour.RoyalBlue => Color.FromArgb(6, 102, 219),
             FlagColour.DarkGreen => Color.FromArgb(0, 102, 56),
-            FlagColour.Gold => Color.FromArgb(252, 209, 22),
+            FlagColour.Yellow => Color.FromArgb(252, 209, 22),
             FlagColour.Black => Color.FromArgb(0, 0, 0),
             FlagColour.LightGreen => Color.FromArgb(0, 153, 28),
             FlagColour.LightBlue => Color.FromArgb(108, 207, 246),
