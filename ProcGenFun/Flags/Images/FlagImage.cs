@@ -39,7 +39,6 @@ public static class FlagImage
         pattern switch
         {
             Solid solid => GetSolidFlagElements(solid),
-            Canton canton => GetCantonFlagElements(canton),
             VerticalBisection verticalBisection => GetVerticalBisectionFlagElements(verticalBisection),
             HorizontalBisection horizontalBisection => GetHorizontalBisectionFlagElements(horizontalBisection),
             VerticalTriband verticalTriband => GetVerticalTribandFlagElements(verticalTriband),
@@ -62,27 +61,6 @@ public static class FlagImage
             Y = 0,
             Width = FlagWidth,
             Height = FlagHeight
-        };
-    }
-
-    private static IEnumerable<SvgElement> GetCantonFlagElements(Canton canton)
-    {
-        yield return new SvgRectangle
-        {
-            Fill = new SvgColourServer(FlagImageColours.GetColor(canton.Field)),
-            X = 0,
-            Y = 0,
-            Width = FlagWidth,
-            Height = FlagHeight
-        };
-        
-        yield return new SvgRectangle
-        {
-            Fill = new SvgColourServer(FlagImageColours.GetColor(canton.CantonColour)),
-            X = 0,
-            Y = 0,
-            Width = FlagWidth / 2,
-            Height = FlagHeight / 2
         };
     }
 

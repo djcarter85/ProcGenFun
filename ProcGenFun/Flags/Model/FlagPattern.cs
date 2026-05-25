@@ -6,7 +6,6 @@ using Dunet;
 public partial record FlagPattern
 {
     public partial record Solid(FlagColour Field);
-    public partial record Canton(FlagColour Field, FlagColour CantonColour);
     public partial record VerticalBisection(FlagColour Left, FlagColour Right);
     public partial record HorizontalBisection(FlagColour Top, FlagColour Bottom, HorizontalBisectionDecoration Decoration);
     public partial record VerticalTriband(FlagColour Left, FlagColour Middle, FlagColour Right);

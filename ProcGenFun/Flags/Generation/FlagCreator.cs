@@ -9,7 +9,6 @@ public static class FlagCreator
     public static IDistribution<Flag> FlagDist() =>
         WeightedDiscreteDistributionBuilder<IDistribution<Flag>>.Empty()
             .Add(SolidFlagCreator.Dist(), 15)
-            .Add(CantonFlagCreator.Dist(), 15)
             .Add(VerticalBisectionCreator.Dist(), 25)
             .Add(HorizontalBisectionCreator.Dist(), 35)
             .Add(VerticalTribandCreator.Dist(), 50)
