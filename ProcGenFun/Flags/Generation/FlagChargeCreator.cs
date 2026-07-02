@@ -25,7 +25,7 @@ public static class FlagChargeCreator
         FlagChargeSize size,
         FlagChargeLocation location) =>
         from colour in FlagColours.AllowedAdjacentToDist(backgroundColours)
-        from count in Uniform.NewInclusive(1, 4)
+        from count in Uniform.NewInclusive(1, 5)
         select (IReadOnlyList<FlagCharge>)new List<FlagCharge>
         {
             new(
